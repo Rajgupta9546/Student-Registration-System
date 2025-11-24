@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #f3f3f3;
+    padding: 20px;
+    width: 60%;
+}
+
+/* ===== HEADER STYLING ===== */
+header{
+    text-align: center;
+    margin-bottom: 20px;
+    background: #007bff;      
+    color: white;              
+    padding: 20px;
+    border-radius: 8px;
+}
+
+header h1{
+    font-size: 32px;
+}
+
+header p{
+    margin-top: 5px;
+}
+
+/* ===== SECTIONS ===== */
+
+/* Register Student Section */
+.form-section{
+    background: #e8f3ff;     
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border-left: 5px;
+}
+
+/* Student Records Section */
+.display-section{
+    background:white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border-left: 5px;
+}
+
+/* FORM */
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input{
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button{
+    padding: 12px;
+    border: none;
+    background: #28a745;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+form button:hover{
+    background: #218838;
+}
+
+/* TABLE */
+#scrollContainer{
+    max-height: 350px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th{
+    background: #ff9800;
+    color: white;
+}
+
+table th, td{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.edit-btn{
+    background: orange;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.delete-btn{
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 640px){
+    header h1{
+        font-size: 24px;
+    }
+    form input{
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 641px) and (max-width: 1024px){
+    header h1{
+        font-size: 28px;
+    }
+}
